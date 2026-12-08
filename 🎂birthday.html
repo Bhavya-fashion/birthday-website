@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Birthday Surprise</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+  <style>
+    
+body {
+    background :#79adab;
+    color: #f6e8d0;
+    text-align: center;
+    font-family: Arial;
+}
+
+.container {
+    margin-top: 100px;
+}
+
+.year-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.year-box input {
+    width: 45px;
+    height: 50px;
+    text-align: center;
+    font-size: 25px;
+    border: 2px solid hwb(51 0% 3%);
+    border-radius: 10px;
+}
+
+button {
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: hwb(50 0% 3%);
+    border: none;
+    border-radius: 20px;
+    font-size: 18px;
+}
+
+  </style>
+<body>
+
+    <div class="container">
+
+        <h1>🎁 Birthday Surprise</h1>
+
+        <p>Enter Your Birth Year</p>
+
+        <div class="year-box">
+            <input type="text" maxlength="1" id="b1">
+            <input type="text" maxlength="1" id="b2">
+            <input type="text" maxlength="1" id="b3">
+            <input type="text" maxlength="1" id="b4">
+        </div>
+
+        <button onclick="verifyYear()">Enter</button>
+
+        <h2 id="result"></h2>
+
+    </div>
+
+</body>
+  <script>
+    
+function verifyYear() {
+
+    let year =
+        document.getElementById("b1").value +
+        document.getElementById("b2").value +
+        document.getElementById("b3").value +
+        document.getElementById("b4").value;
+
+    if (year === "2009") {
+
+        document.getElementById("result").innerHTML =
+         `HAPPY Birthday! MASTER ❤️🎉 
+           wishing you a day filled with
+            happines,love and beautiful memories`;
+      }
+    else {
+
+        document.getElementById("result").innerHTML =
+        "❌ Wrong Birth Year! Try Again.";
+
+    }
+}
+
+  </script>
+</html>
